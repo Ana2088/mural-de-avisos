@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mural de Recados</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Mural de Recados</h1>
+    <button id="ordenar-btn">Ordenar por Autor</button>
+  </header>
+
+  <main>
+    <ul id="mural-lista"></ul>
+  </main>
+
+  <button id="btn-adicionar" title="Adicionar novo recado">+</button>
+
+  <div id="modal-recado" class="modal">
+    <div class="modal-conteudo">
+      <button class="fechar-modal">&times;</button>
+      <h2>Adicionar Novo Recado</h2>
+      <form id="novo-recado-form">
+        <input type="text" id="autor" placeholder="Seu nome" required />
+        <textarea id="mensagem" placeholder="Escreva seu recado..." required></textarea>
+        <button type="submit">Adicionar</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
